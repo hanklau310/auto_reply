@@ -1,0 +1,13 @@
+Windows Deployment Steps
+Step A: Install Python & Libraries
+Download and install Python 3.11+. Check "Add Python to PATH" during installation.
+
+Open Command Prompt (CMD) and run:
+
+DOS
+pip install playwright playwright-stealth google-generativeai
+playwright install chromium
+
+
+Step B: Generate state.json (The Login Session)
+Run this one-time script to log in manually and save your session so the bot doesn't need your password:
